@@ -3,7 +3,7 @@
 <br/>
 
 1. nädal
-* [Lehekülje prototüüp](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/1.-osa)
+* [Lehekülje prototüüp]https://marvelapp.com/project/3333826/)
 * [Projektiplaan](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/Projektiplaan)
 <br/>
 2. nädal
