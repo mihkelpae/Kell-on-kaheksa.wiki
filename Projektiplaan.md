@@ -1,1 +1,2 @@
-1
+*Oma projektis kasutame HTML, CSS, Spring boot, JavaScript, MySQL.
+*Kuna palju programmidega oleme veel võõrad, siis üritame igaüks teha tutvust nende programmidega mingil määral. Seejärel saame arutada, kes mingi programmiga tihedamalt tegelema hakkab. Eksperimenteerime ilma juhita. Kõik 3 on võrdsed. Ülesande saabumisel teeme ülesande tükkideks, ja jaotame kolme vahel enamvähem võrdselt ära. Projekti saab panustada täpselt nii palju aega, kui vaja. Kuna lõpupoole jääb eksamite ja ajapiirangute tõttu väheseks, siis üritame alguses tegusamad olla ning projekti kiiresti veepeale saada. Vahel hakkame tegema projekti Liivi hoones koos, aga enamus ajast teeme seda oma kodus ja suhtleme facebooki kaudu. 
