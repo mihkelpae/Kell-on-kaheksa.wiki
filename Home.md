@@ -3,3 +3,6 @@ Rühmaliikmed on:
 * Erik Mukk
 * Mihkel Pae
 * Juri Baranov
+<br/>
+<br/>
+Meie rakenduse asukoht veebis on [siin](kell0n8.herokuapp.com).
