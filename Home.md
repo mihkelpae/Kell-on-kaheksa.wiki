@@ -5,4 +5,4 @@ Rühmaliikmed on:
 * Juri Baranov
 <br/>
 <br/>
-Meie rakenduse asukoht veebis on [siin](kell0n8.herokuapp.com).
+Meie rakenduse asukoht veebis on [siin](www.kell0n8.herokuapp.com).
