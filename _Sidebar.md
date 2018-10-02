@@ -8,6 +8,6 @@
 * [1. etapi kokkuvõte](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/1.-etapi-kokkuv%C3%B5te)
 
 2. etapp
-* [2. nädala kokkuvõte](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/2.-n%C3%A4dala-kokkuv%C3%B5te)
+* [2. etapi kokkuvõte](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/2.-etapi-kokkuv%C3%B5te)
 
 
