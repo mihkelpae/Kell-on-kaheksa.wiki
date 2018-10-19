@@ -10,4 +10,7 @@
 2. etapp
 * [2. etapi kokkuvõte](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/2.-etapi-kokkuv%C3%B5te)
 
+3. etapp
+* [3. etapi kokkuvõte](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/3.-etapi-kokkuv%C3%B5te)
+
 
