@@ -19,3 +19,5 @@
 5. etapp
 * [5. etapi kokkuvõte](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/5.-etapi-kokkuv%C3%B5te)
 
+6. etapp
+* [6. etapi kokkuvõte](https://github.com/mihkelpae/Kell-on-kaheksa/wiki/6.-etapi-kokkuv%C3%B5te)
